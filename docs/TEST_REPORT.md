@@ -1,5 +1,17 @@
 # Test report
 
+## Phase 5 Workbench and publication
+
+| Check | Status | Evidence |
+| --- | --- | --- |
+| Workbench installation | PASS | Oracle-signed Workbench 8.0.47 MSI installed with Windows Installer exit code 0. The installed app launched. |
+| Workbench scripting | PASS | Real Workbench GRT parser and query module ran the prepared DDL, seed, eight analytics, two locking reads and summary against a separate loopback instance. Workbench sessions 13 and 14 reproduced the wait and duplicate response. |
+| Interactive Workbench GUI | NOT RUN | The Windows Computer Use pipe was unavailable. The launched interactive SQL Editor did not connect through automation, so no GUI screenshot was captured. |
+| Native MySQL and data preservation | PASS | A separate disposable schema passed the same native SQL and two-connection lock check. All 99 live payments, 96 receipts and the counter matched before and after. |
+| Public GitHub | PASS | Anonymous API request and clean clone verified public access and expected files. The published history uses the authenticated GitHub noreply identity. |
+
+[Workbench transcript](evidence/phase5-workbench-scripting.txt) · [Native lock evidence](evidence/phase5-native-lock.txt) · [Full native SQL results](evidence/phase5-native-workbench-script.txt) · [Public repository evidence](evidence/phase5-publication.txt)
+
 ## Phase 3 release checks
 
 The final schema and app were checked on MySQL 8.4.13 and Streamlit 1.68.0. The prior padded-value failure is closed. The Phase 1 and Phase 2 evidence below remains historical.

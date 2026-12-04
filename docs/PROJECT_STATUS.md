@@ -2,13 +2,19 @@
 
 Updated December 4, 2026, Europe/Istanbul.
 
+## Phase 5 publication and Workbench
+
+[SubTrack is public on GitHub](https://github.com/alibiten/SubTrack). An anonymous API call and clean clone verified public access, the default branch and the contents. The first published commit `31dad37cb8068a5d3adfa53341776e9f7518c9b7` uses the authenticated account's GitHub noreply address for both author and committer. The local repository had no earlier commits. The published history and candidate files were screened for known credentials and private records. The frozen application and DDL still match the audited archive. [Publication evidence](evidence/phase5-publication.txt)
+
+Oracle-signed MySQL Workbench 8.0.47 installed and launched. Its scripting engine passed the prepared SQL and the two-session lock test on a separate loopback MySQL 8.4.13 instance. The interactive SQL Editor and screenshot were not verified. The Windows Computer Use native pipe was unavailable and the automated SQL Editor connection did not open. The native-client run independently verified the prepared SQL, the lock and unchanged application financial records. [Workbench evidence](evidence/phase5-workbench-scripting.txt) · [Native verification](evidence/phase5-native-lock.txt)
+
 ## Phase 4 submission preparation
 
 The [genuine external ChatGPT audit](SubTrack_Phase3_Independent_AI_Audit.md) is retained verbatim. The static audit passed, and its DDL hash matches the current SQL. The schema and application are frozen and match the audited archive byte-for-byte. Existing MySQL and Streamlit test evidence remains the runtime record.
 
-The [submission checklist](SUBMISSION_CHECKLIST.md) covers the Workbench handoff, GitHub publication and collection of four original reflections. A fresh Workbench SQL file is ready in `.local/`. The GUI check remains NOT RUN. GitHub has no configured remote or publishing authorization. Keep the private backup, references, credentials, course identifiers and any identifiable reflection files outside the published repository.
+The [submission checklist](SUBMISSION_CHECKLIST.md) covers the Workbench handoff and collection of four original reflections. Phase 4 prepared an unused Workbench SQL file in `.local/`; Phase 5 published GitHub. Keep the private backup, references, credentials, course identifiers and any identifiable reflection files outside the published repository.
 
-The Phase 4 publication scan checked 63 candidate files for known local secrets, credential-shaped values, private reference names and non-example email addresses. It also checked Git exclusions and matched the two synthetic screenshots to the reviewed archive. The current Git author email still needs public-attribution approval or replacement with a noreply address before committing.
+The Phase 4 publication scan checked 63 candidate files for known local secrets, credential-shaped values, private reference names and non-example email addresses. It also checked Git exclusions and matched the two synthetic screenshots to the reviewed archive. Phase 5 published commits under the authenticated account's GitHub noreply identity.
 
 ## Phase 3 release
 
@@ -22,10 +28,10 @@ Phase 2 prepared the original review snapshot. A fresh database suite, Streamlit
 
 ## Current workspace
 
-SubTrack is implemented in this local workspace. Git 2.54.0 is initialized on main with no remote. GitHub CLI was unavailable. Git Credential Manager was installed, but its GitHub account-list command did not verify authentication. The three source PDFs remain under the ignored references directory. Lab 2's ERD and Lab 3's rubric were visually inspected. The team-identifying source pages are private.
+SubTrack is implemented in this workspace. Git 2.54.0 tracks `main` and its authorized public remote. The three source PDFs remain under the ignored references directory. The team-identifying source pages are private.
 
 - Windows 10 build 19045. Python 3.12.14 in .venv, with a separately present Python 3.14.6. The Windows launcher alias was inaccessible inside the session, so the bundled Python 3.12 executable created the virtual environment.
-- Portable MySQL Community Server 8.4.13 from Oracle's ZIP, checksum verified. No service installation. Port 33416 binds to 127.0.0.1, with X Protocol disabled. The data directory and local option file are under .local. MySQL Workbench was unavailable.
+- Portable MySQL Community Server 8.4.13 from Oracle's ZIP, checksum verified. No service installation. Port 33416 binds to 127.0.0.1, with X Protocol disabled. The data directory and local option file are under .local. Workbench 8.0.47 is installed.
 - Main local schema subtrack, plus uniquely named disposable schemas. The clean seed holds 326 rows. Eight analytical queries and the transaction example ran in Phase 3. The Phase 1 browser run verified data persistence across Streamlit processes. See TEST_REPORT.md.
 - Local Streamlit app on 127.0.0.1:8501. Register a local account or use the fictional avery@example.test demo account with its generated password in the ignored .local/demo-password.txt. The demo is a catalogue administrator.
 
@@ -44,7 +50,7 @@ Run Streamlit in a second tab.
 ## Submission gates
 
 1. Run the prepared SQL in Workbench on the defense laptop and rehearse the two-session lock. Keep the real GUI evidence for the report.
-2. Authorize the owner, visibility and publication of the separate SubTrack GitHub repository. Confirm grader access to the published URL.
+2. Use the [verified public URL](https://github.com/alibiten/SubTrack) at the top of the final report.
 3. Collect four individual paragraphs based on the preserved audit using REFLECTION_QUESTIONS.md. Ask the instructor to confirm the scope of email masking and internal numbering.
 4. Assemble Squad_16_FinalReport.pdf when the published URL, original reflections and Workbench evidence are available. Submit it through the course channel and attend the live defense.
 

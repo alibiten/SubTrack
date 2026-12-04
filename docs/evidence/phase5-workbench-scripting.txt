@@ -1,0 +1,7 @@
+PASS Oracle MySQL Workbench 8.0.47 GRT statement parser and DB query module executed the prepared DDL, seed, eight analytical queries, two locking reads and final summary.
+Isolated fixture: subtrack_workbench_af5e07b07c4e on a separate loopback MySQL Server 8.4.13 instance.
+Result row counts: [64, 16, 64, 21, 64, 4, 20, 12, 1, 1, 1]
+Final summary: ['subtrack_workbench_af5e07b07c4e', '8.4.13', '11', '7', '8', '8', '24', '99', '96']
+Execution was through Workbench scripting. The interactive SQL Editor was not verified.
+PASS two Workbench module sessions ['13', '14']: B waited, A committed, B returned duplicate.
+A before commit [[['130', '97']]]; B after commit [[['3']], [['130', 'Paid', '3.25', 'USD', '97', 'duplicate']]]

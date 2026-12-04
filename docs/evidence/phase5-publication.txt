@@ -1,0 +1,6 @@
+﻿PASS anonymous GitHub API reports public visibility and default branch main.
+PASS unauthenticated clone with credential helpers disabled.
+Repository: https://github.com/alibiten/SubTrack
+Verified content commit: 31dad37cb8068a5d3adfa53341776e9f7518c9b7
+README, requirements, app, SQL, tests, both ERDs and independent audit matched the local files.
+Git history and release files were scanned before push. The commit uses the authenticated account's GitHub noreply author and committer address.
