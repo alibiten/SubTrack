@@ -1,0 +1,19 @@
+MySQL 8.4.13; disposable schema subtrack_test_4b84aff245
+PASS fresh DDL and seed
+PASS analytics Q01-Q08 plus two Q09 locking results; result row counts: [64, 16, 64, 21, 64, 4, 20, 12, 1, 1]
+Seed counts: {'categories': 5, 'notifications': 32, 'paymentreceipts': 96, 'payments': 99, 'receiptsequence': 1, 'services': 8, 'subscriptionplans': 16, 'subscriptionstatushistory': 29, 'userprofiles': 8, 'users': 8, 'usersubscriptions': 24} total: 326
+PASS registration_profile_and_login
+PASS registration_rolls_back_when_profile_insert_fails
+PASS constraints_and_catalogue_crud
+  Checked 15 canonical values and 45 leading-space, trailing-space and lowercase variants.
+PASS exact_sql_domains_and_single_type_reminders
+PASS duplicate_subscription_and_initial_history_rollback
+PASS status_ties_unused_due_reminders_and_cancel
+PASS status_rollback_and_ownership
+  Both requests waited on the held lock. Race results: [(19, ('confirmed', 98)), (23, ('duplicate', None))]
+PASS concurrent_payment_confirmation
+PASS receipt_and_confirmation_rollback
+  Different dates in the clamped February period: ['confirmed', 'duplicate']
+PASS canonical_periods_actual_date_and_legacy_keys
+PASS reconnect_and_confirmed_dashboard_views
+PASS 11 integration cases; schema retained for inspection: subtrack_test_4b84aff245

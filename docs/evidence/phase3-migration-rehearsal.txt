@@ -1,0 +1,11 @@
+PASS restored a 54044-byte pre-migration backup into a disposable schema.
+PASS preflight rejected padded legacy data before executing any DDL.
+MySQL 8.4.13; migrating subtrack_rehearsal_2ec7fe64c3
+Upgraded Users.
+Upgraded SubscriptionPlans.
+Upgraded SubscriptionStatusHistory.
+Upgraded Payments.
+Upgraded Notifications.
+PASS unchanged rows including payments=99, receipts=96, sequence=1, status entries=29, users=9, reminders=32.
+MySQL 8.4.13; migrating subtrack_rehearsal_2ec7fe64c3
+PASS unchanged rows including payments=99, receipts=96, sequence=1, status entries=29, users=9, reminders=32.

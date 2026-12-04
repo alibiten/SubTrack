@@ -1,0 +1,5 @@
+PASS registration, sign out, failed authentication and valid login
+PASS create subscription and explicit duplicate confirmation
+PASS edit, manual unused flag, explicit payment, archive, and live dashboard KPI
+PASS real FK deletion alert, admin create and eligible hard delete
+PASS application reinitialization, separate login and persisted data

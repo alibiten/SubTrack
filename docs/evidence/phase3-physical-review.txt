@@ -1,0 +1,15 @@
+Metadata validated: 11 tables, 49 columns, 9 FKs, 7 UNIQUE constraints, 19 CHECK constraints.
+Byte-identical from migrated live and fresh metadata: SubTrack-physical.svg 28eb8c1e7045f4e4d06bec5f6a89edf6b96d6db8881a240093d112061bb23434
+Byte-identical from migrated live and fresh metadata: SubTrack-physical.drawio 8e21777ace7f08d53cad44b36fa8808ec1959ce145b07f7f84457a2f81e9eb3b
+PASS subtrack matches packaged DDL instantiated in subtrack_workbench_3e8a06e942af:
+tables=18, columns=107, keys=31, checks=19, indexes=32, actions=9, views=7, triggers=7
+categories.category_id [1] --groups-- services.category_id [0..N]
+payments.payment_id [1] --has receipt-- paymentreceipts.payment_id [0..1]
+services.service_id [1] --offers-- subscriptionplans.service_id [0..N]
+subscriptionplans.plan_id [1] --is selected in-- usersubscriptions.plan_id [0..N]
+users.user_id [1] --has profile-- userprofiles.user_id [0..1]
+users.user_id [1] --tracks-- usersubscriptions.user_id [0..N]
+usersubscriptions.subscription_id [1] --schedules-- notifications.subscription_id [0..N]
+usersubscriptions.subscription_id [1] --incurs-- payments.subscription_id [0..N]
+usersubscriptions.subscription_id [1] --records-- subscriptionstatushistory.subscription_id [0..N]
+PASS mechanics: labelled mandatory FKs, derived cardinalities, enforced CHECKs, removed base attributes, and derived View columns

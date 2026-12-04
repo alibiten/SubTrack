@@ -1,0 +1,5 @@
+Independent connection IDs: 227 228
+A uncommitted result: [[(130, 100)]]
+B still waiting after 0.5s while A holds the lock
+B after A commits: [[(3,)], [(130, 'Paid', Decimal('3.25'), 'USD', 100, 'duplicate')]]
+PASS two-session SQL demo

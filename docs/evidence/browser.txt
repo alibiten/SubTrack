@@ -1,0 +1,2 @@
+PASS Edge opened seeded Overview and payment history; saved synthetic profile.
+PASS fresh Streamlit process (8276 -> 17124): profile and dashboard payment persisted.

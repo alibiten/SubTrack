@@ -1,0 +1,1 @@
+Metadata validated: 11 tables, 50 columns, 9 FKs, 7 UNIQUE constraints, 19 CHECK constraints.

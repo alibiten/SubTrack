@@ -1,0 +1,15 @@
+MySQL 8.4.13; disposable schema subtrack_test_55c2b2bdc0
+PASS fresh DDL and seed
+PASS analytics Q01-Q08 plus two Q09 locking results; result row counts: [64, 16, 64, 21, 64, 4, 20, 12, 1, 1]
+Seed counts: {'categories': 5, 'notifications': 32, 'paymentreceipts': 96, 'payments': 99, 'receiptsequence': 1, 'services': 8, 'subscriptionplans': 16, 'subscriptionstatushistory': 29, 'userprofiles': 8, 'users': 8, 'usersubscriptions': 24} total: 326
+PASS registration_profile_and_login
+PASS registration_rolls_back_when_profile_insert_fails
+PASS constraints_and_catalogue_crud
+PASS duplicate_subscription_and_initial_history_rollback
+PASS status_ties_unused_due_reminders_and_cancel
+PASS status_rollback_and_ownership
+  Both requests waited on the held lock. Race results: [(19, ('duplicate', None)), (23, ('confirmed', 98))]
+PASS concurrent_payment_confirmation
+PASS receipt_and_confirmation_rollback
+PASS reconnect_and_confirmed_dashboard_views
+PASS 9 integration cases; schema retained for inspection: subtrack_test_55c2b2bdc0

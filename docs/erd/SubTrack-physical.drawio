@@ -1,0 +1,118 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="physical" name="SubTrack physical ERD">
+    <mxGraphModel grid="1" page="1" pageWidth="2230" pageHeight="1180">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fk0" value="has profile" parent="1" source="Users" target="UserProfiles" edge="1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;strokeColor=#286078;labelBackgroundColor=#f7fbf9;exitX=0.55;exitY=1;entryX=0.55;entryY=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="287" y="419" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk1" value="groups" parent="1" source="Categories" target="Services" edge="1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeColor=#286078;labelBackgroundColor=#f7fbf9;exitX=1;exitY=0.44;entryX=0;entryY=0.43;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="531" y="876" />
+              <mxPoint x="531" y="854" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk2" value="offers" parent="1" source="Services" target="SubscriptionPlans" edge="1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeColor=#286078;labelBackgroundColor=#f7fbf9;exitX=0.52;exitY=0;entryX=0.52;entryY=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="821" y="754" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk3" value="tracks" parent="1" source="Users" target="UserSubscriptions" edge="1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeColor=#286078;labelBackgroundColor=#f7fbf9;exitX=1;exitY=0.21;entryX=0;entryY=0.26;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="519" y="211" />
+              <mxPoint x="519" y="187" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk4" value="is selected in" parent="1" source="SubscriptionPlans" target="UserSubscriptions" edge="1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeColor=#286078;labelBackgroundColor=#f7fbf9;exitX=0.52;exitY=0;entryX=0.52;entryY=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="821" y="431" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk5" value="incurs" parent="1" source="UserSubscriptions" target="Payments" edge="1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeColor=#286078;labelBackgroundColor=#f7fbf9;exitX=1;exitY=0.18;entryX=0;entryY=0.2;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1101" y="166" />
+              <mxPoint x="1101" y="168" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk6" value="records" parent="1" source="UserSubscriptions" target="SubscriptionStatusHistory" edge="1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeColor=#286078;labelBackgroundColor=#f7fbf9;exitX=1;exitY=0.42;entryX=0;entryY=0.26;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1083" y="228" />
+              <mxPoint x="1083" y="551" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk7" value="schedules" parent="1" source="UserSubscriptions" target="Notifications" edge="1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeColor=#286078;labelBackgroundColor=#f7fbf9;exitX=1;exitY=0.68;entryX=0;entryY=0.28;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1065" y="295" />
+              <mxPoint x="1065" y="830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk8" value="has receipt" parent="1" source="Payments" target="PaymentReceipts" edge="1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;strokeColor=#286078;labelBackgroundColor=#f7fbf9;exitX=1;exitY=0.22;entryX=0;entryY=0.34;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1645" y="174" />
+              <mxPoint x="1645" y="171" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Users" value="&lt;div style=&quot;font-size:16px;font-weight:bold;background:#133e4b;color:white;padding:7px&quot;&gt;Users&lt;/div&gt;&lt;div style=&quot;font-family:Consolas,monospace;font-size:12px;padding:8px;white-space:pre&quot;&gt;PK&amp;nbsp;&amp;nbsp;user_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;AUTO_INCREMENT&lt;br/&gt;email&amp;nbsp;&amp;nbsp;varchar(255)&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;password_hash&amp;nbsp;&amp;nbsp;varchar(255)&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;catalogue_role&amp;nbsp;&amp;nbsp;varchar(16)&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;DEFAULT&amp;nbsp;Subscriber&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;COLLATE&amp;nbsp;utf8mb4_0900_bin&lt;br/&gt;created_at&amp;nbsp;&amp;nbsp;datetime(6)&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;DEFAULT&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;CURRENT_TIMESTAMP(6)&lt;br/&gt;UNIQUE&amp;nbsp;(email)&lt;br/&gt;CHECK&amp;nbsp;(catalogue_role&amp;nbsp;in&amp;nbsp;(&amp;#x27;Subscriber&amp;#x27;,&amp;nbsp;&amp;#x27;Admin&amp;#x27;))&lt;/div&gt;" style="rounded=1;html=1;fillColor=#ffffff;strokeColor=#90aeb0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="170" width="434" height="194" />
+        </mxCell>
+        <mxCell id="UserProfiles" value="&lt;div style=&quot;font-size:16px;font-weight:bold;background:#133e4b;color:white;padding:7px&quot;&gt;UserProfiles&lt;/div&gt;&lt;div style=&quot;font-family:Consolas,monospace;font-size:12px;padding:8px;white-space:pre&quot;&gt;PK/FK&amp;nbsp;&amp;nbsp;user_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;full_name&amp;nbsp;&amp;nbsp;varchar(120)&amp;nbsp;NOT&amp;nbsp;NULL&lt;/div&gt;" style="rounded=1;html=1;fillColor=#ffffff;strokeColor=#90aeb0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="475" width="434" height="82" />
+        </mxCell>
+        <mxCell id="Categories" value="&lt;div style=&quot;font-size:16px;font-weight:bold;background:#133e4b;color:white;padding:7px&quot;&gt;Categories&lt;/div&gt;&lt;div style=&quot;font-family:Consolas,monospace;font-size:12px;padding:8px;white-space:pre&quot;&gt;PK&amp;nbsp;&amp;nbsp;category_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;AUTO_INCREMENT&lt;br/&gt;category_name&amp;nbsp;&amp;nbsp;varchar(60)&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;UNIQUE&amp;nbsp;(category_name)&lt;/div&gt;" style="rounded=1;html=1;fillColor=#ffffff;strokeColor=#90aeb0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="833" width="434" height="98" />
+        </mxCell>
+        <mxCell id="UserSubscriptions" value="&lt;div style=&quot;font-size:16px;font-weight:bold;background:#133e4b;color:white;padding:7px&quot;&gt;UserSubscriptions&lt;/div&gt;&lt;div style=&quot;font-family:Consolas,monospace;font-size:12px;padding:8px;white-space:pre&quot;&gt;PK&amp;nbsp;&amp;nbsp;subscription_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;AUTO_INCREMENT&lt;br/&gt;FK&amp;nbsp;&amp;nbsp;user_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;FK&amp;nbsp;&amp;nbsp;plan_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;start_at&amp;nbsp;&amp;nbsp;datetime(6)&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;next_renewal_at&amp;nbsp;&amp;nbsp;datetime(6)&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;agreed_price&amp;nbsp;&amp;nbsp;decimal(10,2)&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;agreed_currency&amp;nbsp;&amp;nbsp;char(3)&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;COLLATE&amp;nbsp;ascii_bin&lt;br/&gt;marked_as_unused&amp;nbsp;&amp;nbsp;tinyint(1)&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;DEFAULT&amp;nbsp;0&lt;br/&gt;CHECK&amp;nbsp;regexp_like(agreed_currency,&amp;nbsp;&amp;#x27;^[A-Z]{3}$&amp;#x27;,&amp;nbsp;&amp;#x27;c&amp;#x27;)&lt;br/&gt;CHECK&amp;nbsp;(agreed_price&amp;nbsp;&amp;gt;=&amp;nbsp;0)&lt;br/&gt;CHECK&amp;nbsp;(marked_as_unused&amp;nbsp;in&amp;nbsp;(0,&amp;nbsp;1))&lt;br/&gt;CHECK&amp;nbsp;(next_renewal_at&amp;nbsp;&amp;gt;&amp;nbsp;start_at)&lt;/div&gt;" style="rounded=1;html=1;fillColor=#ffffff;strokeColor=#90aeb0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="595" y="120" width="434" height="258" />
+        </mxCell>
+        <mxCell id="SubscriptionPlans" value="&lt;div style=&quot;font-size:16px;font-weight:bold;background:#133e4b;color:white;padding:7px&quot;&gt;SubscriptionPlans&lt;/div&gt;&lt;div style=&quot;font-family:Consolas,monospace;font-size:12px;padding:8px;white-space:pre&quot;&gt;PK&amp;nbsp;&amp;nbsp;plan_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;AUTO_INCREMENT&lt;br/&gt;FK&amp;nbsp;&amp;nbsp;service_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;plan_name&amp;nbsp;&amp;nbsp;varchar(100)&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;standard_price&amp;nbsp;&amp;nbsp;decimal(10,2)&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;currency&amp;nbsp;&amp;nbsp;char(3)&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;COLLATE&amp;nbsp;ascii_bin&lt;br/&gt;billing_cycle&amp;nbsp;&amp;nbsp;varchar(10)&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;COLLATE&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;utf8mb4_0900_bin&lt;br/&gt;UNIQUE&amp;nbsp;(service_id,&amp;nbsp;plan_name,&amp;nbsp;billing_cycle)&lt;br/&gt;CHECK&amp;nbsp;(billing_cycle&amp;nbsp;in&amp;nbsp;(&amp;#x27;Monthly&amp;#x27;,&amp;nbsp;&amp;#x27;Yearly&amp;#x27;))&lt;br/&gt;CHECK&amp;nbsp;regexp_like(currency,&amp;nbsp;&amp;#x27;^[A-Z]{3}$&amp;#x27;,&amp;nbsp;&amp;#x27;c&amp;#x27;)&lt;br/&gt;CHECK&amp;nbsp;(standard_price&amp;nbsp;&amp;gt;=&amp;nbsp;0)&lt;/div&gt;" style="rounded=1;html=1;fillColor=#ffffff;strokeColor=#90aeb0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="595" y="485" width="434" height="226" />
+        </mxCell>
+        <mxCell id="Services" value="&lt;div style=&quot;font-size:16px;font-weight:bold;background:#133e4b;color:white;padding:7px&quot;&gt;Services&lt;/div&gt;&lt;div style=&quot;font-family:Consolas,monospace;font-size:12px;padding:8px;white-space:pre&quot;&gt;PK&amp;nbsp;&amp;nbsp;service_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;AUTO_INCREMENT&lt;br/&gt;FK&amp;nbsp;&amp;nbsp;category_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;service_name&amp;nbsp;&amp;nbsp;varchar(120)&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;website_url&amp;nbsp;&amp;nbsp;varchar(255)&amp;nbsp;NULL&lt;br/&gt;UNIQUE&amp;nbsp;(service_name)&lt;/div&gt;" style="rounded=1;html=1;fillColor=#ffffff;strokeColor=#90aeb0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="595" y="798" width="434" height="130" />
+        </mxCell>
+        <mxCell id="Payments" value="&lt;div style=&quot;font-size:16px;font-weight:bold;background:#133e4b;color:white;padding:7px&quot;&gt;Payments&lt;/div&gt;&lt;div style=&quot;font-family:Consolas,monospace;font-size:12px;padding:8px;white-space:pre&quot;&gt;PK&amp;nbsp;&amp;nbsp;payment_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;AUTO_INCREMENT&lt;br/&gt;FK&amp;nbsp;&amp;nbsp;subscription_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;billing_period_start&amp;nbsp;&amp;nbsp;date&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;paid_at&amp;nbsp;&amp;nbsp;datetime(6)&amp;nbsp;NULL&lt;br/&gt;amount&amp;nbsp;&amp;nbsp;decimal(10,2)&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;currency&amp;nbsp;&amp;nbsp;char(3)&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;COLLATE&amp;nbsp;ascii_bin&lt;br/&gt;payment_status&amp;nbsp;&amp;nbsp;varchar(10)&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;DEFAULT&amp;nbsp;Pending&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;COLLATE&amp;nbsp;utf8mb4_0900_bin&lt;br/&gt;UNIQUE&amp;nbsp;(subscription_id,&amp;nbsp;billing_period_start)&lt;br/&gt;CHECK&amp;nbsp;(((payment_status&amp;nbsp;=&amp;nbsp;&amp;#x27;Paid&amp;#x27;)&amp;nbsp;and&amp;nbsp;(paid_at&amp;nbsp;is&amp;nbsp;not&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;null)&amp;nbsp;and&amp;nbsp;(paid_at&amp;nbsp;&amp;gt;=&amp;nbsp;&amp;#x27;1000-01-01&amp;#x27;))&amp;nbsp;or&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;((payment_status&amp;nbsp;&amp;lt;&amp;gt;&amp;nbsp;&amp;#x27;Paid&amp;#x27;)&amp;nbsp;and&amp;nbsp;(paid_at&amp;nbsp;is&amp;nbsp;null)))&lt;br/&gt;CHECK&amp;nbsp;(amount&amp;nbsp;&amp;gt;=&amp;nbsp;0)&lt;br/&gt;CHECK&amp;nbsp;regexp_like(currency,&amp;nbsp;&amp;#x27;^[A-Z]{3}$&amp;#x27;,&amp;nbsp;&amp;#x27;c&amp;#x27;)&lt;br/&gt;CHECK&amp;nbsp;(payment_status&amp;nbsp;in&amp;nbsp;(&amp;#x27;Pending&amp;#x27;,&amp;nbsp;&amp;#x27;Paid&amp;#x27;,&amp;nbsp;&amp;#x27;Failed&amp;#x27;))&lt;/div&gt;" style="rounded=1;html=1;fillColor=#ffffff;strokeColor=#90aeb0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1150" y="110" width="434" height="290" />
+        </mxCell>
+        <mxCell id="SubscriptionStatusHistory" value="&lt;div style=&quot;font-size:16px;font-weight:bold;background:#133e4b;color:white;padding:7px&quot;&gt;SubscriptionStatusHistory&lt;/div&gt;&lt;div style=&quot;font-family:Consolas,monospace;font-size:12px;padding:8px;white-space:pre&quot;&gt;PK&amp;nbsp;&amp;nbsp;history_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;AUTO_INCREMENT&lt;br/&gt;FK&amp;nbsp;&amp;nbsp;subscription_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;new_status&amp;nbsp;&amp;nbsp;varchar(12)&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;COLLATE&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;utf8mb4_0900_bin&lt;br/&gt;changed_at&amp;nbsp;&amp;nbsp;datetime(6)&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;DEFAULT&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;CURRENT_TIMESTAMP(6)&lt;br/&gt;CHECK&amp;nbsp;(new_status&amp;nbsp;in&amp;nbsp;(&amp;#x27;Active&amp;#x27;,&amp;nbsp;&amp;#x27;Paused&amp;#x27;,&amp;nbsp;&amp;#x27;Cancelled&amp;#x27;,&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;#x27;Expired&amp;#x27;))&lt;/div&gt;" style="rounded=1;html=1;fillColor=#ffffff;strokeColor=#90aeb0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1150" y="505" width="434" height="178" />
+        </mxCell>
+        <mxCell id="Notifications" value="&lt;div style=&quot;font-size:16px;font-weight:bold;background:#133e4b;color:white;padding:7px&quot;&gt;Notifications&lt;/div&gt;&lt;div style=&quot;font-family:Consolas,monospace;font-size:12px;padding:8px;white-space:pre&quot;&gt;PK&amp;nbsp;&amp;nbsp;notification_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;AUTO_INCREMENT&lt;br/&gt;FK&amp;nbsp;&amp;nbsp;subscription_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;renewal_at&amp;nbsp;&amp;nbsp;datetime(6)&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;sent_at&amp;nbsp;&amp;nbsp;datetime(6)&amp;nbsp;NULL&lt;br/&gt;status&amp;nbsp;&amp;nbsp;varchar(12)&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;DEFAULT&amp;nbsp;Pending&amp;nbsp;COLLATE&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;utf8mb4_0900_bin&lt;br/&gt;UNIQUE&amp;nbsp;(subscription_id,&amp;nbsp;renewal_at)&lt;br/&gt;CHECK&amp;nbsp;(status&amp;nbsp;in&amp;nbsp;(&amp;#x27;Pending&amp;#x27;,&amp;nbsp;&amp;#x27;Sent&amp;#x27;,&amp;nbsp;&amp;#x27;Failed&amp;#x27;,&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;#x27;Cancelled&amp;#x27;))&lt;br/&gt;CHECK&amp;nbsp;(((status&amp;nbsp;=&amp;nbsp;&amp;#x27;Sent&amp;#x27;)&amp;nbsp;and&amp;nbsp;(sent_at&amp;nbsp;is&amp;nbsp;not&amp;nbsp;null))&amp;nbsp;or&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;((status&amp;nbsp;&amp;lt;&amp;gt;&amp;nbsp;&amp;#x27;Sent&amp;#x27;)&amp;nbsp;and&amp;nbsp;(sent_at&amp;nbsp;is&amp;nbsp;null)))&lt;/div&gt;" style="rounded=1;html=1;fillColor=#ffffff;strokeColor=#90aeb0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1150" y="762" width="434" height="242" />
+        </mxCell>
+        <mxCell id="PaymentReceipts" value="&lt;div style=&quot;font-size:16px;font-weight:bold;background:#133e4b;color:white;padding:7px&quot;&gt;PaymentReceipts&lt;/div&gt;&lt;div style=&quot;font-family:Consolas,monospace;font-size:12px;padding:8px;white-space:pre&quot;&gt;PK&amp;nbsp;&amp;nbsp;receipt_number&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;FK&amp;nbsp;&amp;nbsp;payment_id&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;issued_at&amp;nbsp;&amp;nbsp;datetime(6)&amp;nbsp;NOT&amp;nbsp;NULL&amp;nbsp;DEFAULT&lt;br/&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;CURRENT_TIMESTAMP(6)&lt;br/&gt;voided_at&amp;nbsp;&amp;nbsp;datetime(6)&amp;nbsp;NULL&lt;br/&gt;UNIQUE&amp;nbsp;(payment_id)&lt;br/&gt;CHECK&amp;nbsp;(receipt_number&amp;nbsp;&amp;gt;&amp;nbsp;0)&lt;br/&gt;CHECK&amp;nbsp;((voided_at&amp;nbsp;is&amp;nbsp;null)&amp;nbsp;or&amp;nbsp;(voided_at&amp;nbsp;&amp;gt;=&amp;nbsp;issued_at))&lt;/div&gt;" style="rounded=1;html=1;fillColor=#ffffff;strokeColor=#90aeb0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1705" y="110" width="434" height="178" />
+        </mxCell>
+        <mxCell id="ReceiptSequence" value="&lt;div style=&quot;font-size:16px;font-weight:bold;background:#133e4b;color:white;padding:7px&quot;&gt;ReceiptSequence&lt;/div&gt;&lt;div style=&quot;font-family:Consolas,monospace;font-size:12px;padding:8px;white-space:pre&quot;&gt;PK&amp;nbsp;&amp;nbsp;sequence_id&amp;nbsp;&amp;nbsp;tinyint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;next_number&amp;nbsp;&amp;nbsp;bigint&amp;nbsp;unsigned&amp;nbsp;NOT&amp;nbsp;NULL&lt;br/&gt;CHECK&amp;nbsp;(next_number&amp;nbsp;&amp;gt;&amp;nbsp;0)&lt;br/&gt;CHECK&amp;nbsp;(sequence_id&amp;nbsp;=&amp;nbsp;1)&lt;/div&gt;" style="rounded=1;html=1;fillColor=#ffffff;strokeColor=#90aeb0;verticalAlign=top;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1705" y="505" width="434" height="114" />
+        </mxCell>
+        <mxCell id="heading" value="&lt;b&gt;SubTrack · Physical Crow’s Foot ERD · MySQL 8.4&lt;/b&gt;" style="text;html=1;fontSize=25;align=left;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="25" width="1730" height="66" />
+        </mxCell>
+        <mxCell id="legend" value="|| exactly one     ○| zero or one     ○&amp;lt; zero or many     /     PK primary key     /     FK foreign key&lt;br/&gt;All FKs RESTRICT deletion except Users → UserProfiles (CASCADE). Application registration creates one mandatory profile per user.&lt;br/&gt;Users ↔ SubscriptionPlans (M:N) resolves through UserSubscriptions. Application creates its first status atomically.&lt;br/&gt;ReceiptSequence is a singleton locked when issuing a receipt. There is no FK between the counter and the ledger.&lt;br/&gt;All tables use InnoDB. Schema defaults to utf8mb4. Stored application timestamps and spending windows use UTC." style="text;html=1;fontSize=15;align=left;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="1015" width="1900" height="135" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

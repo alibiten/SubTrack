@@ -1,0 +1,7 @@
+Isolated schema: subtrack_workbench_e081cd796565
+Connection A: 1761; B: 1762
+A before commit: [[(130, 97)]]
+B waiting after 0.5 seconds: True
+B after A commits: [[(3,)], [(130, 'Paid', Decimal('3.25'), 'USD', 97, 'duplicate')]]
+Existing application financial records unchanged: 99 payments, 96 receipts, same counter and row digest.
+PASS in independent native MySQL connections. This is not Workbench GUI evidence.

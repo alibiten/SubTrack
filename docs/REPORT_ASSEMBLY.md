@@ -1,0 +1,13 @@
+# Final report assembly
+
+Prepare one Squad_16_FinalReport.pdf after collecting the four personal reflections, Workbench evidence and published repository URL. Use Times New Roman or Calibri at 11–12 pt, 1.15 line spacing and bold headings. Place the active GitHub link at the top of page 1. Use the course's private submission channel for any required team identification. The scheduled deadline is December 14, 2026 at 09:00.
+
+1. Problem and differentiation. Adapt COMPETITIVE_ANALYSIS.md and cite official product pages.
+2. Schema evolution. Summarize CHANGELOG.md and show the final physical ERD. Use a landscape page or split detail panels at readable scale, and retain a link to the whole editable diagram.
+3. Rules and privacy. Include BUSINESS_RULES.md, the implemented masking example and transactional internal-number proof.
+4. Design and SQL. Use NORMALIZATION.md, the MySQL DDL location, seed counts and observed examples from ANALYTICS.md.
+5. Working application. Include synthetic screenshots and the real test results, independent-connection evidence, and any remaining Workbench caveats.
+6. Independent audit. Use the [genuine external ChatGPT audit](SubTrack_Phase3_Independent_AI_Audit.md) for the date, scope, decision, pros and cons. Include each member's own critique. The audited DDL is reproduced in AI_AUDIT_PACKAGE.md.
+7. References and reproducibility. Give launch instructions, GitHub files and the two-session demo. Document demo limitations and unresolved scope questions.
+
+Use REQUIREMENTS_MATRIX.md to check that every criterion has evidence. The live defense guide belongs in rehearsal materials. Verify the public repository and Page 1 link before rendering and visually inspecting the final PDF.

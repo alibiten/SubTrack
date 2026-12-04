@@ -1,0 +1,8 @@
+﻿Streamlit writes paused; verified backup size: 54044 bytes.
+MySQL 8.4.13; migrating subtrack
+Upgraded Users.
+Upgraded SubscriptionPlans.
+Upgraded SubscriptionStatusHistory.
+Upgraded Payments.
+Upgraded Notifications.
+PASS unchanged rows including payments=99, receipts=96, sequence=1, status entries=29, users=9, reminders=32.

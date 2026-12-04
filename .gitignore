@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+.local/
+references/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+Squad_16_FinalReport.pdf
+SubTrack_Independent_Review.zip
+SubTrack_Final_Review.zip

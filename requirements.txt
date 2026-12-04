@@ -1,0 +1,5 @@
+streamlit==1.68.0
+mysql-connector-python==9.7.0
+argon2-cffi==25.1.0
+python-dotenv==1.2.4
+pandas==2.3.3

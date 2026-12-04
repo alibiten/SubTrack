@@ -1,0 +1,15 @@
+PASS live subtrack matches packaged DDL instantiated in subtrack_workbench_9b83f3982990:
+tables=18, columns=109, keys=32, checks=19, indexes=33, actions=9, views=7, triggers=7
+categories.category_id [1] --groups-- services.category_id [0..N]
+payments.payment_id [1] --has receipt-- paymentreceipts.payment_id [0..1]
+services.service_id [1] --offers-- subscriptionplans.service_id [0..N]
+subscriptionplans.plan_id [1] --is selected in-- usersubscriptions.plan_id [0..N]
+users.user_id [1] --has profile-- userprofiles.user_id [0..1]
+users.user_id [1] --tracks-- usersubscriptions.user_id [0..N]
+usersubscriptions.subscription_id [1] --schedules-- notifications.subscription_id [0..N]
+usersubscriptions.subscription_id [1] --incurs-- payments.subscription_id [0..N]
+usersubscriptions.subscription_id [1] --records-- subscriptionstatushistory.subscription_id [0..N]
+PASS mechanics: labelled mandatory FKs, derived cardinalities, enforced CHECKs, removed base attributes, and derived View columns
+FINDING: direct SQL accepted padded billing_cycle: 'Monthly '
+FINDING: padded lifecycle status reached the current-status View: 'Active '
+Review probes rolled back.
