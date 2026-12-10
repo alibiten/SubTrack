@@ -1,5 +1,11 @@
 # Test report
 
+## December 4 manual Workbench GUI verification
+
+The supplied manual verification record shows Workbench 26.10.0.1 connecting to MySQL 8.4.13 on December 4. The fresh verification script returned 11 tables, seven views, eight users, eight profiles, 24 subscriptions, 99 payments and 96 receipts. Visible Output entries were OK; the complete intermediate output was not captured. Independent GUI sessions 1777 and 1782 demonstrated payment 130, receipt 97 and the second session's Paid/duplicate result. The GUI wait duration was not measured; recorded separate two-connection tests establish the lock wait. Screenshots are in the private course report.
+
+The earlier sections below are historical test records; NOT RUN describes their earlier phase status, not the current GUI status. No new runtime tests were performed during the final report edits.
+
 ## Phase 5 Workbench and publication
 
 | Check | Status | Evidence |

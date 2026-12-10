@@ -1,6 +1,12 @@
 # Project status
 
-Updated December 4, 2026, Europe/Istanbul.
+Updated December 11, 2026, Europe/Istanbul.
+
+## Final report and manual verification
+
+The supplied manual verification record shows Workbench 26.10.0.1 connecting to MySQL 8.4.13 on December 4. The fresh verification script returned 11 tables, seven views, eight users, eight profiles, 24 subscriptions, 99 payments and 96 receipts. Visible Output entries were OK; the complete intermediate output was not captured. Independent GUI sessions 1777 and 1782 demonstrated payment 130, receipt 97 and the second session's Paid/duplicate result. The GUI wait duration was not measured; recorded separate two-connection tests establish the lock wait. Screenshots are in the private course report.
+
+The squad representative confirmed that all four members reviewed and approved their individual audit critiques. The private report includes the four paragraphs. The final report has been assembled, but course submission and the live defense have not yet been confirmed. The instructor has not confirmed whether email masking and internal receipt numbering satisfy the full privacy and legal-numbering rubric. The application and DDL are unchanged.
 
 ## Phase 5 publication and Workbench
 
@@ -31,9 +37,9 @@ Phase 2 prepared the original review snapshot. A fresh database suite, Streamlit
 SubTrack is implemented in this workspace. Git 2.54.0 tracks `main` and its authorized public remote. The three source PDFs remain under the ignored references directory. The team-identifying source pages are private.
 
 - Windows 10 build 19045. Python 3.12.14 in .venv, with a separately present Python 3.14.6. The Windows launcher alias was inaccessible inside the session, so the bundled Python 3.12 executable created the virtual environment.
-- Portable MySQL Community Server 8.4.13 from Oracle's ZIP, checksum verified. No service installation. Port 33416 binds to 127.0.0.1, with X Protocol disabled. The data directory and local option file are under .local. Workbench 8.0.47 is installed.
+- Portable MySQL Community Server 8.4.13 from Oracle's ZIP, checksum verified. No service installation. Port 33416 binds to 127.0.0.1, with X Protocol disabled. The data directory and local option file are under .local. Workbench 8.0.47 was installed for the historical scripting check; Workbench 26.10.0.1 was used for the successful manual GUI check.
 - Main local schema subtrack, plus uniquely named disposable schemas. The clean seed holds 326 rows. Eight analytical queries and the transaction example ran in Phase 3. The Phase 1 browser run verified data persistence across Streamlit processes. See TEST_REPORT.md.
-- Local Streamlit app on 127.0.0.1:8501. Register a local account or use the fictional avery@example.test demo account with its generated password in the ignored .local/demo-password.txt. The demo is a catalogue administrator.
+- Local Streamlit app configured for 127.0.0.1:8501. Register a local account or use the fictional avery@example.test demo account with its generated password in the ignored .local/demo-password.txt. The demo is a catalogue administrator.
 
 If the portable MySQL process was stopped, run it from this workspace in one PowerShell tab.
 
@@ -49,8 +55,8 @@ Run Streamlit in a second tab.
 
 ## Submission gates
 
-1. Run the prepared SQL in Workbench on the defense laptop and rehearse the two-session lock. Keep the real GUI evidence for the report.
+1. Manual Workbench GUI verification and two-session demonstration completed December 4. Restart MySQL and Streamlit if needed; rehearse with a fresh disposable schema on the defense laptop.
 2. Use the [verified public URL](https://github.com/alibiten/SubTrack) at the top of the final report.
-3. Collect four individual paragraphs based on the preserved audit using REFLECTION_QUESTIONS.md. Ask the instructor to confirm the scope of email masking and internal numbering.
-4. Assemble Squad_16_FinalReport.pdf when the published URL, original reflections and Workbench evidence are available. Submit it through the course channel and attend the live defense.
+3. Four individual paragraphs are approved, as confirmed by the squad representative. Instructor acceptance of the privacy and internal-receipt scope remains unconfirmed.
+4. The private final PDF has been assembled. Submit it through the course channel and attend the live defense; submission has not yet been confirmed.
 

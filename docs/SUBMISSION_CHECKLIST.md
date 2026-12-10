@@ -4,14 +4,14 @@ The [independent ChatGPT audit](SubTrack_Phase3_Independent_AI_Audit.md) passed 
 
 ## Workbench on the defense laptop
 
-Follow the [one-script procedure](WORKBENCH_VERIFICATION.md), save a screenshot of the result grid and Action Output, then rehearse the lock with [two independent connections](../sql/concurrency_demo/README.md). Keep the screenshots under the ignored `.local/` directory for private report assembly.
+Manual Workbench GUI verification and the two-session demonstration were completed on December 4. The private report contains the screenshots. Restart the server and app if needed and rehearse the [two-session demo](../sql/concurrency_demo/README.md) using a fresh disposable schema before the defense.
 
 ## Use the verified public repository
 
 Use [alibiten/SubTrack](https://github.com/alibiten/SubTrack) at the top of page 1. A clean clone with credential helpers disabled verified that the grader can access the README, application, SQL, tests, ERDs and audit. The public history uses the account's GitHub noreply identity. Recheck any later changes for private material before pushing. [Publication evidence](evidence/phase5-publication.txt)
 
-## Collect reflections and finish the submission
+## Approved reflections and submission
 
-Share the audit and [four role prompts](REFLECTION_QUESTIONS.md) inside the squad. Each person returns one original paragraph under their assigned role. Collect the four in one private document using the order BO, DD, AID and CED. Keep signatures, names and course identifiers in the private submission materials as applicable. Ask the instructor whether email masking and internal receipt numbering meet the rubric for SubTrack's scope. Record the actual answer.
+The squad representative confirmed that all four members reviewed and approved their individual audit critiques. The private report includes the four paragraphs. Keep identifiable course materials outside the public repository. Instructor acceptance of the privacy and internal-receipt scope remains unconfirmed.
 
-Provide the four paragraphs, published URL, Workbench evidence, and any instructor response for [final report assembly](REPORT_ASSEMBLY.md). Verify the repository link on page 1, submit the PDF through the course channel, and rehearse the [defense](PRESENTATION_GUIDE.md).
+The private final report has been assembled. Submission has not yet been confirmed. Verify the repository link on page 1, submit the PDF through the course channel, and rehearse the [defense](PRESENTATION_GUIDE.md).
