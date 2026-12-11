@@ -7,7 +7,16 @@ references/
 __pycache__/
 *.py[cod]
 .streamlit/secrets.toml
-Squad_16_FinalReport.pdf
-SubTrack_Independent_Review.zip
-SubTrack_Final_Review.zip
-SubTrack_Submission_Materials.zip
+
+# Local development and defense materials
+/AGENTS.md
+/docs/PRESENTATION_GUIDE.md
+/docs/REFLECTION_QUESTIONS.md
+
+# Private report and local archives
+*[Ff]inal[Rr]eport.*
+*[Ff]inal_[Rr]eport.*
+*[Ff]inal [Rr]eport.*
+*[Rr]eflection*.pdf
+*[Rr]eflection*.docx
+/*.zip

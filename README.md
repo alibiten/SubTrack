@@ -1,10 +1,10 @@
 # SubTrack
 
-SubTrack is Squad 16's Database Systems I project. It tracks personal subscriptions, upcoming renewals, explicitly confirmed payments and spending by currency in a local Streamlit app backed by MySQL.
+SubTrack is a Database Systems I project. It tracks personal subscriptions, upcoming renewals, explicitly confirmed payments and spending by currency in a local Streamlit app backed by MySQL.
 
 - [Physical ERD](docs/erd/SubTrack-physical.svg) and [editable Draw.io](docs/erd/SubTrack-physical.drawio)
 - [Business rules](docs/BUSINESS_RULES.md), [grading matrix](docs/REQUIREMENTS_MATRIX.md) and [verification](docs/TEST_REPORT.md)
-- [Current handoff](docs/PROJECT_STATUS.md) and [live defense guide](docs/PRESENTATION_GUIDE.md)
+- [Project status](docs/PROJECT_STATUS.md) and [submission checklist](docs/SUBMISSION_CHECKLIST.md)
 
 ## Windows setup
 
@@ -26,6 +26,8 @@ Use Python 3.12, MySQL Community Server 8.4 and MySQL Workbench. Start a local M
    mysql.exe --host=127.0.0.1 --port=3306 --user=root --password --default-character-set=utf8mb4 --execute="SOURCE sql/02_data_seed.sql"
    mysql.exe --host=127.0.0.1 --port=3306 --user=root --password --default-character-set=utf8mb4 --execute="SOURCE sql/03_business_queries.sql"
    ```
+
+   Run the first command for a fresh setup. The second loads the optional fictional seed, and the third runs the analytical queries. To start with an empty catalogue, omit the seed and promote a registered account to administrator after first launch.
 
 3. Create the app database account as the setup administrator. MySQL returns a generated password on the first statement. Create a local `.env` using the names below. Set the correct server port and enter the generated password privately.
 
@@ -56,7 +58,7 @@ Use Python 3.12, MySQL Community Server 8.4 and MySQL Workbench. Start a local M
    .\.venv\Scripts\python.exe scripts/configure_demo.py avery@example.test --activate-seed --admin
    ```
 
-   For an already registered user, pass their email and `--admin` without `--activate-seed`. Account passwords are Argon2id hashes. Users may add missing services and plans under an existing category. Admins may create categories, rename category/service/plan names, update plan prices and safely delete catalogue rows with no dependents.
+   For an already registered user, pass their email and `--admin` without `--activate-seed`, then sign out and back in. Account passwords are Argon2id hashes. Users may add missing services and plans under an existing category. Admins may create categories, rename category/service/plan names, update plan prices and safely delete catalogue rows with no dependents.
 
 ## Demo behavior
 
@@ -70,12 +72,20 @@ Reports group by the actual payment date entered for new confirmations. The rece
 
 ## Reproduce verification
 
-Run the integration runner with a local MySQL setup account that can create schemas and triggers. Supply an ignored client option file with a `[client]` section containing host, port, user and password. The runner creates a randomly named `subtrack_test_…` schema and retains it for inspection. It never drops an existing database.
+Run the integration runner with a local MySQL setup account that can create schemas and triggers. Supply an ignored client option file with a `[client]` section containing host, port, user and password. Create the `.local` directory for the option file if needed. The runner creates a randomly named `subtrack_test_…` schema and retains it for inspection. It never drops an existing database.
 
 ```powershell
 .\.venv\Scripts\python.exe tests/mysql_integration.py --admin-config .local/root.env
 .\.venv\Scripts\python.exe scripts/generate_erd.py
 ```
+
+To run the Streamlit integration suite, use the disposable schema printed by the MySQL runner.
+
+```powershell
+.\.venv\Scripts\python.exe tests/streamlit_integration.py --admin-config .local/root.env --schema "subtrack_test_REPLACE_ME"
+```
+
+Replace `subtrack_test_REPLACE_ME` with the schema name from that run.
 
 For Workbench rehearsal, the runner leaves subscription 3's due Pending payment intact. See the [two-session script](sql/concurrency_demo/README.md). Use a separate fresh fixture for each committed rehearsal.
 
@@ -83,4 +93,4 @@ For a single-run Workbench check against a fresh schema, use the [exact verifica
 
 ## Repository
 
-`app/` contains the Streamlit entry point, parameterized database access and transactional use cases. `sql/` contains the schema, seed and analytics. `docs/` contains the rubric matrix, ERD, report material and observed evidence. Private source PDFs and credentials are excluded from version control.
+`app/` contains the Streamlit entry point, parameterized database access and transactional use cases. `sql/` contains the schema, seed and analytics. `docs/` contains the rubric matrix, ERD, report material and observed evidence. Private reports, credentials and rehearsal materials stay local. The public screenshots use synthetic data and document an earlier UI verification. [Browser evidence](docs/evidence/browser.txt)
